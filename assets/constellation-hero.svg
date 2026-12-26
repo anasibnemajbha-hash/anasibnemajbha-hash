@@ -1,0 +1,212 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" role="img" aria-label="Anas Ibne Majbha — Bioluminescent Neural Constellation">
+  <defs>
+    <radialGradient id="bgCore" cx="50%" cy="46%" r="55%">
+      <stop offset="0%" stop-color="#0f293a" stop-opacity="0.72"/>
+      <stop offset="45%" stop-color="#091124" stop-opacity="0.88"/>
+      <stop offset="100%" stop-color="#040711" stop-opacity="1"/>
+    </radialGradient>
+    <radialGradient id="glowCyan" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#2dd4bf" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#2dd4bf" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowViolet" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#a855f7" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#a855f7" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="nameGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="55%" stop-color="#67e8f9"/>
+      <stop offset="100%" stop-color="#c4b5fd"/>
+    </linearGradient>
+    <linearGradient id="path1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#2dd4bf"/>
+    </linearGradient>
+    <linearGradient id="path2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#a855f7"/>
+      <stop offset="100%" stop-color="#38bdf8"/>
+    </linearGradient>
+    <linearGradient id="cardBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0d1629" stop-opacity="0.92"/>
+      <stop offset="100%" stop-color="#080e1c" stop-opacity="0.96"/>
+    </linearGradient>
+    <filter id="softGlow" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <style>
+      .sans { font-family: ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+      .ring-spin { transform-origin: 640px 332px; animation: spin 42s linear infinite; }
+      .ring-spin-rev { transform-origin: 640px 332px; animation: spinRev 60s linear infinite; }
+      .pulse-line { stroke-dasharray: 8 10; animation: dashFlow 3.5s linear infinite; }
+      .twinkle1 { animation: twinkle 3.6s ease-in-out infinite; }
+      .twinkle2 { animation: twinkle 4.8s ease-in-out 1.4s infinite; }
+      @keyframes spin { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+      @keyframes spinRev { from { transform: rotate(360deg); } to { transform: rotate(0deg); } }
+      @keyframes dashFlow { to { stroke-dashoffset: -36; } }
+      @keyframes twinkle { 0%, 100% { opacity: 0.25; } 50% { opacity: 0.95; } }
+    </style>
+  </defs>
+
+  <!-- Canvas Backdrop -->
+  <rect width="1280" height="720" rx="22" fill="#040711"/>
+  <rect width="1280" height="720" rx="22" fill="url(#bgCore)"/>
+  <circle cx="640" cy="332" r="290" fill="url(#glowCyan)"/>
+  <circle cx="240" cy="500" r="250" fill="url(#glowViolet)"/>
+  <circle cx="1040" cy="180" r="250" fill="url(#glowCyan)"/>
+
+  <!-- Subtle Starfield -->
+  <g>
+    <circle cx="110" cy="48" r="1.6" fill="#94a3b8" class="twinkle1"/>
+    <circle cx="490" cy="68" r="2.0" fill="#67e8f9" class="twinkle2"/>
+    <circle cx="790" cy="52" r="1.6" fill="#c4b5fd" class="twinkle1"/>
+    <circle cx="1160" cy="44" r="2.1" fill="#5eead4" class="twinkle2"/>
+    <circle cx="420" cy="560" r="1.8" fill="#38bdf8" class="twinkle1"/>
+    <circle cx="870" cy="578" r="1.8" fill="#a855f7" class="twinkle2"/>
+    <circle cx="1180" cy="590" r="1.4" fill="#67e8f9" class="twinkle1"/>
+    <circle cx="86" cy="605" r="1.5" fill="#c4b5fd" class="twinkle2"/>
+  </g>
+
+  <!-- Synaptic Filaments + Travelling Energy Pulses -->
+  <g fill="none">
+    <path id="syn1" d="M 382 146 C 478 146, 464 252, 500 282" stroke="url(#path1)" stroke-width="2" opacity="0.65"/>
+    <path d="M 382 146 C 478 146, 464 252, 500 282" stroke="#67e8f9" stroke-width="2" class="pulse-line" opacity="0.55"/>
+
+    <path id="syn2" d="M 372 454 C 460 454, 476 376, 512 360" stroke="url(#path2)" stroke-width="2" opacity="0.65"/>
+    <path d="M 372 454 C 460 454, 476 376, 512 360" stroke="#c4b5fd" stroke-width="2" class="pulse-line" opacity="0.55"/>
+
+    <path id="syn3" d="M 898 146 C 802 146, 816 252, 780 282" stroke="url(#path1)" stroke-width="2" opacity="0.65"/>
+    <path d="M 898 146 C 802 146, 816 252, 780 282" stroke="#5eead4" stroke-width="2" class="pulse-line" opacity="0.55"/>
+
+    <path id="syn4" d="M 908 454 C 820 454, 804 376, 768 360" stroke="url(#path2)" stroke-width="2" opacity="0.65"/>
+    <path d="M 908 454 C 820 454, 804 376, 768 360" stroke="#38bdf8" stroke-width="2" class="pulse-line" opacity="0.55"/>
+  </g>
+
+  <!-- Endpoint Synapse Dots -->
+  <g filter="url(#softGlow)">
+    <circle cx="382" cy="146" r="4.5" fill="#38bdf8"/>
+    <circle cx="500" cy="282" r="4" fill="#2dd4bf"/>
+    <circle cx="372" cy="454" r="4.5" fill="#a855f7"/>
+    <circle cx="512" cy="360" r="4" fill="#38bdf8"/>
+    <circle cx="898" cy="146" r="4.5" fill="#2dd4bf"/>
+    <circle cx="780" cy="282" r="4" fill="#38bdf8"/>
+    <circle cx="908" cy="454" r="4.5" fill="#38bdf8"/>
+    <circle cx="768" cy="360" r="4" fill="#a855f7"/>
+  </g>
+
+  <!-- Central Orbital Hub -->
+  <g>
+    <circle cx="640" cy="332" r="176" fill="#070d1c" fill-opacity="0.72" stroke="#38bdf8" stroke-opacity="0.38" stroke-width="1.3" stroke-dasharray="6 7" class="ring-spin"/>
+    <circle cx="640" cy="332" r="146" fill="#091124" fill-opacity="0.88" stroke="#2dd4bf" stroke-opacity="0.48" stroke-width="1.4"/>
+    <circle cx="640" cy="332" r="134" fill="none" stroke="#a855f7" stroke-opacity="0.22" stroke-width="1" stroke-dasharray="3 9" class="ring-spin-rev"/>
+
+    <text x="640" y="290" text-anchor="middle" fill="#2dd4bf" font-size="11" letter-spacing="2.4" class="mono">NODE // 00 — CORE</text>
+    <text x="640" y="330" text-anchor="middle" fill="url(#nameGrad)" font-size="31" font-weight="800" class="sans">Anas Ibne Majbha</text>
+    <text x="640" y="356" text-anchor="middle" fill="#94a3b8" font-size="13.5" class="sans">Full-Stack Developer • CSE Student</text>
+
+    <rect x="530" y="374" width="220" height="28" rx="14" fill="#2dd4bf" fill-opacity="0.12" stroke="#2dd4bf" stroke-opacity="0.42" stroke-width="1"/>
+    <text x="640" y="392" text-anchor="middle" fill="#5eead4" font-size="11.5" class="mono">github.com/anasibnemajbha-hash</text>
+  </g>
+
+  <!-- NODE 01: Flagship Project -->
+  <g transform="translate(52, 64)">
+    <rect width="330" height="162" rx="16" fill="url(#cardBg)" stroke="#38bdf8" stroke-opacity="0.42" stroke-width="1.2"/>
+    <text x="22" y="30" fill="#38bdf8" font-size="10.5" letter-spacing="1.4" class="mono">NODE // 01 — FLAGSHIP</text>
+    <text x="22" y="57" fill="#f8fafc" font-size="19" font-weight="800" class="sans">MediTrack Platform</text>
+    <text x="22" y="81" fill="#94a3b8" font-size="12.5" class="sans">Multi-vendor online pharmacy marketplace with</text>
+    <text x="22" y="99" fill="#94a3b8" font-size="12.5" class="sans">batch inventory, expiry workflows &amp; RBAC.</text>
+    <g transform="translate(22, 118)">
+      <rect width="76" height="25" rx="12.5" fill="#38bdf8" fill-opacity="0.13" stroke="#38bdf8" stroke-opacity="0.35"/>
+      <text x="38" y="16.5" text-anchor="middle" fill="#bae6fd" font-size="11" class="mono">React 18</text>
+      <rect x="84" width="102" height="25" rx="12.5" fill="#2dd4bf" fill-opacity="0.14" stroke="#2dd4bf" stroke-opacity="0.38"/>
+      <text x="135" y="16.5" text-anchor="middle" fill="#99f6e4" font-size="11" class="mono">Express + TS</text>
+      <rect x="194" width="66" height="25" rx="12.5" fill="#a855f7" fill-opacity="0.15" stroke="#a855f7" stroke-opacity="0.4"/>
+      <text x="227" y="16.5" text-anchor="middle" fill="#e9d5ff" font-size="11" class="mono">SQLite</text>
+    </g>
+  </g>
+
+  <!-- NODE 02: Design Patterns DNA -->
+  <g transform="translate(58, 376)">
+    <rect width="314" height="172" rx="16" fill="url(#cardBg)" stroke="#a855f7" stroke-opacity="0.44" stroke-width="1.2"/>
+    <text x="22" y="30" fill="#c084fc" font-size="10.5" letter-spacing="1.4" class="mono">NODE // 02 — ARCHITECTURE</text>
+    <text x="22" y="57" fill="#f8fafc" font-size="19" font-weight="800" class="sans">Design Patterns DNA</text>
+    <text x="22" y="81" fill="#94a3b8" font-size="12.5" class="sans">Clean modular engineering applied across</text>
+    <text x="22" y="99" fill="#94a3b8" font-size="12.5" class="sans">domain services, APIs &amp; state workflows.</text>
+    <g transform="translate(22, 114)" fill="#e9d5ff" font-size="10.5" class="mono">
+      <rect width="80" height="23" rx="11.5" fill="#a855f7" fill-opacity="0.14" stroke="#a855f7" stroke-opacity="0.38"/>
+      <text x="40" y="15" text-anchor="middle">Singleton</text>
+      <rect x="86" width="68" height="23" rx="11.5" fill="#a855f7" fill-opacity="0.14" stroke="#a855f7" stroke-opacity="0.38"/>
+      <text x="120" y="15" text-anchor="middle">Factory</text>
+      <rect x="160" width="68" height="23" rx="11.5" fill="#a855f7" fill-opacity="0.14" stroke="#a855f7" stroke-opacity="0.38"/>
+      <text x="194" y="15" text-anchor="middle">Builder</text>
+      <rect x="234" width="58" height="23" rx="11.5" fill="#a855f7" fill-opacity="0.14" stroke="#a855f7" stroke-opacity="0.38"/>
+      <text x="263" y="15" text-anchor="middle">Proxy</text>
+
+      <rect y="30" width="68" height="23" rx="11.5" fill="#a855f7" fill-opacity="0.14" stroke="#a855f7" stroke-opacity="0.38"/>
+      <text x="34" y="45" text-anchor="middle">Facade</text>
+      <rect x="74" y="30" width="76" height="23" rx="11.5" fill="#a855f7" fill-opacity="0.14" stroke="#a855f7" stroke-opacity="0.38"/>
+      <text x="112" y="45" text-anchor="middle">Observer</text>
+      <rect x="156" y="30" width="76" height="23" rx="11.5" fill="#a855f7" fill-opacity="0.14" stroke="#a855f7" stroke-opacity="0.38"/>
+      <text x="194" y="45" text-anchor="middle">Strategy</text>
+    </g>
+  </g>
+
+  <!-- NODE 03: Tech Constellation -->
+  <g transform="translate(898, 64)">
+    <rect width="330" height="172" rx="16" fill="url(#cardBg)" stroke="#2dd4bf" stroke-opacity="0.44" stroke-width="1.2"/>
+    <text x="22" y="30" fill="#2dd4bf" font-size="10.5" letter-spacing="1.4" class="mono">NODE // 03 — TOOLKIT</text>
+    <text x="22" y="57" fill="#f8fafc" font-size="19" font-weight="800" class="sans">Tech Constellation</text>
+    <text x="22" y="81" fill="#94a3b8" font-size="12.5" class="sans">End-to-end stack from interactive UI to typed</text>
+    <text x="22" y="99" fill="#94a3b8" font-size="12.5" class="sans">REST APIs and relational persistence.</text>
+    <g transform="translate(22, 114)" font-size="10.8" class="mono">
+      <rect width="88" height="23" rx="11.5" fill="#2dd4bf" fill-opacity="0.14" stroke="#2dd4bf" stroke-opacity="0.38"/>
+      <text x="44" y="15" text-anchor="middle" fill="#99f6e4">TypeScript</text>
+      <rect x="94" width="60" height="23" rx="11.5" fill="#38bdf8" fill-opacity="0.13" stroke="#38bdf8" stroke-opacity="0.35"/>
+      <text x="124" y="15" text-anchor="middle" fill="#bae6fd">React</text>
+      <rect x="160" width="72" height="23" rx="11.5" fill="#2dd4bf" fill-opacity="0.14" stroke="#2dd4bf" stroke-opacity="0.38"/>
+      <text x="196" y="15" text-anchor="middle" fill="#99f6e4">Node.js</text>
+      <rect x="238" width="68" height="23" rx="11.5" fill="#38bdf8" fill-opacity="0.13" stroke="#38bdf8" stroke-opacity="0.35"/>
+      <text x="272" y="15" text-anchor="middle" fill="#bae6fd">Express</text>
+
+      <rect y="30" width="44" height="23" rx="11.5" fill="#38bdf8" fill-opacity="0.13" stroke="#38bdf8" stroke-opacity="0.35"/>
+      <text x="22" y="45" text-anchor="middle" fill="#bae6fd">C</text>
+      <rect x="50" y="30" width="54" height="23" rx="11.5" fill="#a855f7" fill-opacity="0.14" stroke="#a855f7" stroke-opacity="0.38"/>
+      <text x="77" y="45" text-anchor="middle" fill="#e9d5ff">JWT</text>
+      <rect x="110" y="30" width="48" height="23" rx="11.5" fill="#38bdf8" fill-opacity="0.13" stroke="#38bdf8" stroke-opacity="0.35"/>
+      <text x="134" y="45" text-anchor="middle" fill="#bae6fd">Git</text>
+      <rect x="164" y="30" width="76" height="23" rx="11.5" fill="#2dd4bf" fill-opacity="0.14" stroke="#2dd4bf" stroke-opacity="0.38"/>
+      <text x="202" y="45" text-anchor="middle" fill="#99f6e4">SQLite</text>
+    </g>
+  </g>
+
+  <!-- NODE 04: Live GitHub Pulse -->
+  <g transform="translate(908, 376)">
+    <rect width="314" height="162" rx="16" fill="url(#cardBg)" stroke="#38bdf8" stroke-opacity="0.40" stroke-width="1.2"/>
+    <text x="22" y="30" fill="#38bdf8" font-size="10.5" letter-spacing="1.4" class="mono">NODE // 04 — TELEMETRY</text>
+    <text x="22" y="57" fill="#f8fafc" font-size="19" font-weight="800" class="sans">Live GitHub Pulse</text>
+    <text x="22" y="81" fill="#94a3b8" font-size="12.5" class="sans">Live repository stats, streak metrics &amp;</text>
+    <text x="22" y="99" fill="#94a3b8" font-size="12.5" class="sans">language breakdown synced below.</text>
+    <g transform="translate(22, 118)">
+      <rect width="270" height="8" rx="4" fill="#1e293b"/>
+      <rect width="150" height="8" rx="4" fill="#38bdf8"/>
+      <rect x="154" width="74" height="8" rx="4" fill="#2dd4bf"/>
+      <rect x="232" width="38" height="8" rx="4" fill="#a855f7"/>
+      <text x="0" y="28" fill="#94a3b8" font-size="11" class="mono">TS • React • Node.js • C • SQL</text>
+    </g>
+  </g>
+
+  <!-- Bottom Pill -->
+  <g transform="translate(300, 646)">
+    <rect width="680" height="40" rx="20" fill="#0b1221" fill-opacity="0.92" stroke="#94a3b8" stroke-opacity="0.24"/>
+    <circle cx="28" cy="20" r="4" fill="#2dd4bf"/>
+    <text x="42" y="24" fill="#cbd5e1" font-size="11.5" class="mono">ANIMATED SVG CONSTELLATION</text>
+    <text x="262" y="24" text-anchor="middle" fill="#94a3b8" font-size="11.5" class="mono">•</text>
+    <text x="382" y="24" text-anchor="middle" fill="#cbd5e1" font-size="11.5" class="mono">GITHUB DARK &amp; LIGHT READY</text>
+    <text x="504" y="24" text-anchor="middle" fill="#94a3b8" font-size="11.5" class="mono">•</text>
+    <text x="654" y="24" text-anchor="end" fill="#38bdf8" font-size="11.5" class="mono">COLLABORATE ↗</text>
+  </g>
+</svg>
