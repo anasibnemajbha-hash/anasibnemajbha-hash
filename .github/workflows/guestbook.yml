@@ -1,0 +1,48 @@
+name: Interactive Visitor Guestbook
+
+on:
+  issues:
+    types: [opened]
+
+permissions:
+  issues: write
+  contents: write
+
+jobs:
+  guestbook:
+    if: startsWith(github.event.issue.title, 'guestbook:')
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Update README guestbook counters
+        env:
+          ISSUE_TITLE: ${{ github.event.issue.title }}
+          ISSUE_USER: ${{ github.event.issue.user.login }}
+        run: python3 scripts/update_guestbook.py
+
+      - name: Commit guestbook update
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add README.md
+          if ! git diff --staged --quiet; then
+            git commit -m "chore: update interactive guestbook"
+            git push
+          fi
+
+      - name: Reply and close guestbook issue
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          ISSUE_NUM: ${{ github.event.issue.number }}
+          ISSUE_USER: ${{ github.event.issue.user.login }}
+        run: |
+          gh issue comment "$ISSUE_NUM" --body "Thanks for stopping by, @$ISSUE_USER! Your interaction is now live on the profile."
+          gh issue close "$ISSUE_NUM" --reason completed
