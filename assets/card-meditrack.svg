@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 166" width="580" height="166" role="img" aria-label="MediTrack Project Card">
+  <defs>
+    <linearGradient id="cbg2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0d1526"/>
+      <stop offset="100%" stop-color="#080d18"/>
+    </linearGradient>
+    <style>
+      .sans { font-family: ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    </style>
+  </defs>
+  <rect x="1" y="1" width="578" height="164" rx="14" fill="url(#cbg2)" stroke="#23344d" stroke-width="1.4"/>
+  <text x="24" y="34" fill="#38bdf8" font-size="11.5" font-weight="700" class="mono">CONTRIBUTOR • TS / REACT / NODE</text>
+  <text x="554" y="34" text-anchor="end" fill="#64748b" font-size="12" class="mono">Open Repo ↗</text>
+  <text x="24" y="66" fill="#f8fafc" font-size="21" font-weight="800" class="sans">MediTrack</text>
+  <text x="24" y="92" fill="#94a3b8" font-size="13" class="sans">Multi-vendor online pharmacy platform with customer, vendor,</text>
+  <text x="24" y="110" fill="#94a3b8" font-size="13" class="sans">rider &amp; admin workflows plus 8 GoF design patterns.</text>
+  <g transform="translate(24, 126)" font-size="11.5" class="mono">
+    <rect width="92" height="24" rx="12" fill="#132238" stroke="#38bdf8" stroke-opacity="0.4"/>
+    <text x="46" y="16" text-anchor="middle" fill="#bae6fd">TypeScript</text>
+    <rect x="100" width="92" height="24" rx="12" fill="#132238" stroke="#2dd4bf" stroke-opacity="0.4"/>
+    <text x="146" y="16" text-anchor="middle" fill="#99f6e4">JavaScript</text>
+    <rect x="200" width="66" height="24" rx="12" fill="#132238" stroke="#38bdf8" stroke-opacity="0.4"/>
+    <text x="233" y="16" text-anchor="middle" fill="#bae6fd">React</text>
+    <rect x="274" width="68" height="24" rx="12" fill="#132238" stroke="#a855f7" stroke-opacity="0.4"/>
+    <text x="308" y="16" text-anchor="middle" fill="#e9d5ff">SQLite</text>
+  </g>
+</svg>
