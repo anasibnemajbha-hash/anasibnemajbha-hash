@@ -52,7 +52,7 @@
 | **C** | Implemented CPU scheduling logic, ready-queue management, process monitoring, and Makefiles | [Round-Robin CPU Scheduler](https://github.com/anasibnemajbha-hash/Round-Robin-CPU-Scheduler-with-Real-Time-Web-Visualizer) |
 | **Python** | Backend logic and compliance/rubric checks for academic research workflows | [GrantLens](https://github.com/BlackScyth10101/GrantLens) |
 | **TypeScript & JavaScript** | Full-stack web UIs, Express REST APIs, role-based auth, and design patterns | [MediTrack](https://github.com/BlackScyth10101/MediTrack) · [GrantLens](https://github.com/BlackScyth10101/GrantLens) |
-| **HTML5 & CSS3** | Interactive real-time browser visualizers and responsive frontend pages | [Round-Robin Visualizer](https://github.com/anasibnemajbha-hash/Round-Robin-CPU-Scheduler-with-Real-Time-Web-Visualizer) · [MediTrack](https://github.com/BlackScyth10101/MediTrack) |
+| **HTML5 & CSS3** | Real-time browser visualizers and responsive frontend pages | [Round-Robin Visualizer](https://github.com/anasibnemajbha-hash/Round-Robin-CPU-Scheduler-with-Real-Time-Web-Visualizer) · [MediTrack](https://github.com/BlackScyth10101/MediTrack) |
 | **SQL / SQLite** | Relational database schemas, batch stock tracking, and transaction handling | [MediTrack](https://github.com/BlackScyth10101/MediTrack) |
 | **PowerShell, Batch & Docker** | Local dev automation scripts, build tooling, and containerized setups | [Round-Robin Visualizer](https://github.com/anasibnemajbha-hash/Round-Robin-CPU-Scheduler-with-Real-Time-Web-Visualizer) · [GrantLens](https://github.com/BlackScyth10101/GrantLens) |
 
