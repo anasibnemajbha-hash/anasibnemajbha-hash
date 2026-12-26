@@ -113,8 +113,8 @@ def render_svg(repo_count, lang_count, top_langs):
   <rect x="1.5" y="1.5" width="1197" height="197" rx="14" fill="url(#stBg)" stroke="#233044" stroke-width="1.4"/>
 
   <!-- Left Panel: Experience Summary -->
-  <text x="34" y="38" fill="#38bdf8" font-size="12" font-weight="700" class="mono">TELEMETRY // LIVE REPOSITORY SYNC</text>
-  <text x="34" y="68" fill="#f8fafc" font-size="22" font-weight="800" class="sans">Coding Experience Across GitHub</text>
+  <text x="34" y="38" fill="#38bdf8" font-size="12" font-weight="700" class="mono">GITHUB OVERVIEW</text>
+  <text x="34" y="68" fill="#f8fafc" font-size="22" font-weight="800" class="sans">Coding Experience</text>
 
   <g transform="translate(34, 92)">
     <rect width="152" height="74" rx="10" fill="#0f172a" stroke="#1e2d42"/>
@@ -133,7 +133,7 @@ def render_svg(repo_count, lang_count, top_langs):
   <line x1="585" y1="26" x2="585" y2="174" stroke="#1e293b" stroke-width="1"/>
 
   <!-- Right Panel: Language Breakdown -->
-  <text x="620" y="38" fill="#2dd4bf" font-size="12" font-weight="700" class="mono">LANGUAGES USED SO FAR (BY CODE VOLUME)</text>
+  <text x="620" y="38" fill="#2dd4bf" font-size="12" font-weight="700" class="mono">LANGUAGES USED SO FAR</text>
   <text x="1166" y="38" text-anchor="end" fill="#64748b" font-size="11" class="mono">Synced {now}</text>
 
   <g transform="translate(620, 62)">
