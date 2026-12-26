@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 166" width="580" height="166" role="img" aria-label="Round-Robin CPU Scheduler Card">
+  <defs>
+    <linearGradient id="cbg3" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0d1526"/>
+      <stop offset="100%" stop-color="#080d18"/>
+    </linearGradient>
+    <style>
+      .sans { font-family: ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    </style>
+  </defs>
+  <rect x="1" y="1" width="578" height="164" rx="14" fill="url(#cbg3)" stroke="#23344d" stroke-width="1.4"/>
+  <text x="24" y="34" fill="#c084fc" font-size="11.5" font-weight="700" class="mono">SYSTEMS • C / WEB VISUALIZER</text>
+  <text x="554" y="34" text-anchor="end" fill="#64748b" font-size="12" class="mono">Open Repo ↗</text>
+  <text x="24" y="66" fill="#f8fafc" font-size="21" font-weight="800" class="sans">Round-Robin CPU Scheduler</text>
+  <text x="24" y="92" fill="#94a3b8" font-size="13" class="sans">Native C scheduling engine paired with a real-time browser</text>
+  <text x="24" y="110" fill="#94a3b8" font-size="13" class="sans">visualizer and PowerShell/Makefile automation.</text>
+  <g transform="translate(24, 126)" font-size="11.5" class="mono">
+    <rect width="42" height="24" rx="12" fill="#132238" stroke="#a855f7" stroke-opacity="0.4"/>
+    <text x="21" y="16" text-anchor="middle" fill="#e9d5ff">C</text>
+    <rect x="50" width="62" height="24" rx="12" fill="#132238" stroke="#38bdf8" stroke-opacity="0.4"/>
+    <text x="81" y="16" text-anchor="middle" fill="#bae6fd">HTML5</text>
+    <rect x="120" width="94" height="24" rx="12" fill="#132238" stroke="#2dd4bf" stroke-opacity="0.4"/>
+    <text x="167" y="16" text-anchor="middle" fill="#99f6e4">PowerShell</text>
+    <rect x="222" width="78" height="24" rx="12" fill="#132238" stroke="#a855f7" stroke-opacity="0.4"/>
+    <text x="261" y="16" text-anchor="middle" fill="#e9d5ff">Makefile</text>
+  </g>
+</svg>
